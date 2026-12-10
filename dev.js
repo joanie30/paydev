@@ -1,5 +1,5 @@
 // ============================================================
-// DEV.JS — Atlantas Developer Portal
+// DEV.JS — Havenly Pay Developer Portal
 // Controls EVERYTHING about the user app via Firebase.
 // Including EmailJS keys, all features, institutions, theme.
 // ============================================================
@@ -184,7 +184,7 @@ var DEV = (function(){
     var glowSize=parseInt((document.getElementById('cfg-balanceCardGlowSize')||{}).value||28);
     if(glow){glow.style.background=glowOn?glowColor:'transparent';glow.style.width=glowSize*6+'px';glow.style.height=glowSize*6+'px';glow.style.filter='blur('+(glowSize+12)+'px)';}
     var label=document.getElementById('lp-label');if(label)label.textContent=_getVal('lbl-en-balance')||'Total Balance';
-    var sub=document.getElementById('lp-sub');if(sub)sub.textContent=_getVal('cfg-appName')||'Atlantas';
+    var sub=document.getElementById('lp-sub');if(sub)sub.textContent=_getVal('cfg-appName')||'Havenly Pay';
   }
   function _getCol(key,fallback){
     var h=document.getElementById('cfg-'+key+'-hex');return(h&&h.value)||fallback||'#000';
@@ -581,7 +581,7 @@ var DEV = (function(){
     };
     var newCfg={
       // Branding
-      appName:     _getVal('cfg-appName')||'Atlantas',
+      appName:     _getVal('cfg-appName')||'Havenly Pay',
       appSubtitle: _getVal('cfg-appSubtitle')||'',
       appLogoUrl:  _getVal('cfg-appLogoUrl')||'',
       appIconUrl:  _getVal('cfg-appIconUrl')||'',
@@ -706,9 +706,9 @@ var DEV = (function(){
   function _populateCloudinaryFields(){
     var cl=(_cfg.cloudinary)||{};
     _setVal('cl-cloud',   cl.cloudName||'dbgxllxdb');
-    _setVal('cl-profile', cl.presets&&cl.presets.profile||'atlantas_profile');
-    _setVal('cl-identity',cl.presets&&cl.presets.identity||'atlantas_identity');
-    _setVal('cl-docs',    cl.presets&&cl.presets.docs||'atlantas_docs');
+    _setVal('cl-profile', cl.presets&&cl.presets.profile||'havenlypay_profile');
+    _setVal('cl-identity',cl.presets&&cl.presets.identity||'havenlypay_identity');
+    _setVal('cl-docs',    cl.presets&&cl.presets.docs||'havenlypay_docs');
     _setVal('cl-maxW',    cl.compression&&cl.compression.maxW||1200);
     _setVal('cl-maxH',    cl.compression&&cl.compression.maxH||1200);
     _setVal('cl-quality', cl.compression&&cl.compression.quality||0.82);

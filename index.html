@@ -3,13 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0">
-<title>Atlantas Dev Portal</title>
+<title>Havenly Pay Dev Portal</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#7c3aed">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="Atl Dev">
-<link rel="apple-touch-icon" href="https://i.imgur.com/iN8T10D.jpeg">
+<meta name="apple-mobile-web-app-title" content="HP Dev">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
@@ -142,9 +143,9 @@ button,input,select,textarea{font-family:var(--font);}
 <!-- LOGIN -->
 <div id="dev-login" class="show">
   <div class="lcard">
-    <img src="https://i.imgur.com/iN8T10D.jpeg" alt="">
+    <img src="icons/icon-192.png" alt="">
     <div class="ltitle">Developer Portal</div>
-    <div class="lsub">Atlantas Platform — Restricted Access</div>
+    <div class="lsub">Havenly Pay Platform — Restricted Access</div>
     <input type="email"    class="linp" id="dev-email" placeholder="Developer email" autocomplete="email">
     <input type="password" class="linp" id="dev-pass"  placeholder="Password">
     <button class="lbtn" id="dev-login-btn">Access Developer Portal</button>
@@ -157,8 +158,8 @@ button,input,select,textarea{font-family:var(--font);}
   <div class="sidebar">
     <div class="shead">
       <div class="slogo">
-        <img src="https://i.imgur.com/iN8T10D.jpeg" alt="">
-        <div><div class="sapp">Atlantas</div><div class="sbadge">DEV PORTAL</div></div>
+        <img src="icons/icon-192.png" alt="">
+        <div><div class="sapp">Havenly Pay</div><div class="sbadge">DEV PORTAL</div></div>
       </div>
     </div>
     <div class="snav">
@@ -226,7 +227,7 @@ button,input,select,textarea{font-family:var(--font);}
         <div class="dev-panel">
           <div class="dpt"><span class="dpt-ico">📱</span>App Identity</div>
           <div class="dev-row">
-            <div class="fw"><label>App Name</label><div class="rec-chips" id="rec-app-names"></div><div class="rec-divider">or custom</div><input type="text" class="dev-input" id="cfg-appName" placeholder="Atlantas"></div>
+            <div class="fw"><label>App Name</label><div class="rec-chips" id="rec-app-names"></div><div class="rec-divider">or custom</div><input type="text" class="dev-input" id="cfg-appName" placeholder="Havenly Pay"></div>
             <div class="fw"><label>App Subtitle</label><div class="rec-chips" id="rec-subtitles"></div><div class="rec-divider">or custom</div><input type="text" class="dev-input" id="cfg-appSubtitle" placeholder="Secure · Reliable · Global"></div>
           </div>
           <div class="dev-row">
@@ -242,7 +243,7 @@ button,input,select,textarea{font-family:var(--font);}
       <div class="dev-section" id="section-theme">
         <div class="dev-panel">
           <div class="dpt"><span class="dpt-ico">👁️</span>Balance Card Preview</div>
-          <div class="lp-card" id="lp-card"><div class="lp-glow" id="lp-glow"></div><div class="lp-label" id="lp-label">Total Balance</div><div class="lp-amount">$12,500.00</div><div class="lp-sub" id="lp-sub">Atlantas</div></div>
+          <div class="lp-card" id="lp-card"><div class="lp-glow" id="lp-glow"></div><div class="lp-label" id="lp-label">Total Balance</div><div class="lp-amount">$12,500.00</div><div class="lp-sub" id="lp-sub">Havenly Pay</div></div>
         </div>
         <div class="dev-panel">
           <div class="dpt"><span class="dpt-ico">🎨</span>Color Presets</div>

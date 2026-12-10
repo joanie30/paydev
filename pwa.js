@@ -74,7 +74,7 @@
 
   // Build banner HTML
   function _buildBanner(type){
-    var appName = (window._cfg && window._cfg.appName) || document.title || 'Atlantas';
+    var appName = (window._cfg && window._cfg.appName) || document.title || 'Havenly Pay';
     var appIcon = (window._cfg && window._cfg.appLogoUrl) ? '<img src="'+window._cfg.appLogoUrl+'" style="width:52px;height:52px;border-radius:14px;object-fit:cover;" alt="">' : '<div class="pwa-app-icon">'+appName.charAt(0)+'</div>';
 
     var stepsHTML = '';

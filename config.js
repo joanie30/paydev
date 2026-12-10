@@ -1,4 +1,4 @@
-// CONFIG.JS — Atlantas Platform
+// CONFIG.JS — Havenly Pay Platform
 // <!-- DEMO APPLICATION - FOR DEMONSTRATION PURPOSES ONLY -->
 'use strict';
 
@@ -30,10 +30,10 @@ var DB = {
   countryReqs:'atl_country_requests'
 };
 
-var PLATFORM_URLS = { userApp:'https://atlantas.pages.dev', adminApp:'', devApp:'' };
+var PLATFORM_URLS = { userApp:'', adminApp:'', devApp:'' };
 var ADMIN_EMAIL     = 'admin@aaddmmiimn.com';
 var SUBADMIN_DOMAIN = '@aaddmmiinn.com';
-var INVITE_CODE     = 'ATLANTASINVITE2026';
+var INVITE_CODE     = 'HAVENLYPAYINVITE2026';
 var DEV_EMAIL       = 'developer@gmail.com';
 
 // Cloudinary defaults — real values stored in Firebase by Dev portal
@@ -47,7 +47,7 @@ var SUPPORTED_LANGS = ['en','fr','es','pt'];
 var LANG_NAMES = {en:'English',fr:'Français',es:'Español',pt:'Português'};
 
 var DEV_RECOMMENDATIONS = {
-  appNames:['Atlantas','VaultX','NovaPay','SwiftPay','TrustFlow','NexBank'],
+  appNames:['Havenly Pay','VaultX','NovaPay','SwiftPay','TrustFlow','NexBank'],
   appSubtitles:['Secure · Reliable · Global','Fast · Safe · Simple','Your Money, Your Control'],
   themes:[
     {name:'Ocean Blue',primary:'#1e3fce',accent:'#4d7fff',balBg1:'#0d1117',balBg2:'#1a3a5c',bg:'#f2f4f7',dark:false},

@@ -1,4 +1,4 @@
-// sw.js — Atlantas Dev Portal Service Worker (Real-Time)
+// sw.js — Havenly Pay Dev Portal Service Worker (Real-Time)
 var CACHE = 'atl-dev-v3';
 var ASSETS = ['/', 'index.html', 'dev.js', 'config.js', 'pwa.js', 'manifest.json'];
 
@@ -39,7 +39,7 @@ self.addEventListener('fetch', function(e) {
 
 // ── PUSH NOTIFICATIONS ──────────────────────────────────────
 self.addEventListener('push', function(e) {
-  var data = { title: 'Atlantas Dev', body: 'Developer portal update.', icon: 'https://i.imgur.com/iN8T10D.jpeg', badge: 'https://i.imgur.com/iN8T10D.jpeg', tag: 'atl-dev' };
+  var data = { title: 'Havenly Pay Dev', body: 'Developer portal update.', icon: 'icons/icon-192.png', badge: 'icons/icon-192.png', tag: 'atl-dev' };
   try { if (e.data) { var d = e.data.json(); data = Object.assign(data, d); } } catch (err) {}
   e.waitUntil(
     self.registration.showNotification(data.title, {

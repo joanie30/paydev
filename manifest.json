@@ -1,7 +1,7 @@
 {
-  "name": "Atlantas Dev Portal",
-  "short_name": "Atl Dev",
-  "description": "Atlantas Developer Portal",
+  "name": "Havenly Pay Dev Portal",
+  "short_name": "HP Dev",
+  "description": "Havenly Pay Developer Portal",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
@@ -10,7 +10,29 @@
   "theme_color": "#7c3aed",
   "prefer_related_applications": false,
   "icons": [
-    {"src": "https://i.imgur.com/iN8T10D.jpeg", "sizes": "192x192", "type": "image/jpeg", "purpose": "any maskable"},
-    {"src": "https://i.imgur.com/iN8T10D.jpeg", "sizes": "512x512", "type": "image/jpeg", "purpose": "any maskable"}
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
   ]
 }
